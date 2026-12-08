@@ -43,16 +43,4 @@ This project explores the role of generative AI in higher education, with emphas
 
 By Sambridi Sharma
 
-<p align="center">
-  <img src="Ai research banner.svg" alt="Generative AI in Higher Education research banner" width="1000">
-</p><h1 align="center">The Impact of Generative Artificial Intelligence in Higher Education</h1>
-<p align="center"><strong>Exploring student learning, academic performance, critical thinking, assessment, and responsible AI use</strong></p><p align="center">
-  <img alt="Research status" src="https://img.shields.io/badge/Status-Ongoing_Literature_Review-789780">
-  <img alt="Research topic" src="https://img.shields.io/badge/Topic-Generative_AI-244936">
-  <img alt="Education" src="https://img.shields.io/badge/Field-Higher_Education-426B50">
-</p><p align="center">
-  <a href="https://uofnebraska-my.sharepoint.com/:w:/r/personal/60046354_nebraska_edu/Documents/Genrative%20AI%20in%20higher%20education.docx?d=w76c0ea50628048c5b69550191493ce8a&csf=1&web=1&e=0SbXUa"><img alt="Original research papers" src="https://img.shields.io/badge/Original_Research-Paper_Notes-356B52"></a>
-  <a href="https://uofnebraska-my.sharepoint.com/:w:/r/personal/60046354_nebraska_edu/_layouts/15/Doc.aspx?sourcedoc=%7B0414EA45-02B4-484C-800A-D912D5C07E61%7D&file=Document%201.docx&action=editNew&mobileredirect=true&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.BANNER.NEWBLANK&wdPreviousSession=56436ef2-4e72-454e-b6a6-dc72bfa0407f&wdPreviousSessionSrc=AppHomeWeb&ct=1791914577043"><img alt="Review papers" src="https://img.shields.io/badge/Review_Papers-Notes-789780"></a>
-  <a href="educational-presentations.md"><img alt="Educational presentations" src="https://img.shields.io/badge/Educational-Presentations-426B50"></a>
-</p>
 
