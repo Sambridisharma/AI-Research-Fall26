@@ -40,6 +40,93 @@ This project explores the role of generative AI in higher education, with emphas
 - Investigating how AI influences critical thinking and knowledge construction
 - Exploring the ethical and pedagogical implications of using AI in education
 
+---
+
+## Academic Performance vs. Actual Learning
+
+One important question in this research is whether using generative AI to improve academic performance also leads to better learning.
+
+AI tools can help students complete assignments, solve problems, and understand difficult concepts. However, performing well on an AI-assisted task does not necessarily mean a student can remember or apply that information independently.
+
+### Key Concepts
+
+| Concept | What It Means |
+|---------|---------------|
+| **Academic Performance** | How well students perform on assignments, exams, and academic tasks. |
+| **Knowledge Retention** | How well students remember and recall information over time. |
+| **Critical Thinking** | The ability to analyze information, evaluate evidence, and make independent judgments. |
+| **Creative Thinking** | The ability to develop original ideas and approaches to problems. |
+| **Cognitive Offloading** | Using tools like AI to reduce the mental effort needed to complete a task. |
+| **Assessment Validity** | How accurately an assignment or exam measures the knowledge or skills it is intended to assess. |
+
+### Why Does This Difference Matter?
+
+Research suggests that generative AI can improve performance on certain academic tasks, but these improvements do not always translate into stronger independent learning.
+
+For example:
+
+- **Essel et al. (2024):** Students using ChatGPT had higher adjusted creative-thinking scores than students in the control group.
+- **Barcaui (2025):** Students studying with ChatGPT scored lower on a delayed knowledge-retention test than students using traditional methods.
+- **Urban et al. (2024):** Students using ChatGPT produced higher-quality and more original creative problem-solving solutions.
+
+These studies examine different learning outcomes, so their results cannot be directly compared. However, together they highlight why academic performance, cognitive skills, and long-term knowledge retention should be examined separately.
+
+**Key Question:** Does generative AI help students develop their own understanding, or does it sometimes make completing academic work easier without improving long-term learning?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ---
