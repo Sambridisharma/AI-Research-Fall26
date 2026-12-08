@@ -41,6 +41,30 @@ This project explores the role of generative AI in higher education, with emphas
 - Exploring the ethical and pedagogical implications of using AI in education
 
 
+
+---
+
+## Research Poster & Presentation
+
+### The Impact of Generative Artificial Intelligence in Higher Education
+
+As part of my undergraduate research at the University of Nebraska Omaha, I developed and presented a research poster examining the benefits and challenges of generative AI in higher education.
+
+The poster highlights findings from academic studies on student learning, creative thinking, academic performance, and knowledge retention. Two studies were especially interesting because they demonstrated how AI can improve performance in certain areas while potentially creating challenges for long-term learning.
+
+**Faculty Advisor:** Dr. Kate Cooper
+
+<p align="center">
+  <img src="poster/research-presentation.webp"
+       alt="Sambridi Sharma with her research poster at UNO"
+       width="550">
+</p>
+
+<p align="center">
+  <em>Undergraduate Research Poster Presentation — University of Nebraska Omaha</em>
+</p>
+
+
 By Sambridi Sharma
 
 
