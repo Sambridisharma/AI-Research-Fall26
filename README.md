@@ -42,6 +42,38 @@ This project explores the role of generative AI in higher education, with emphas
 
 ---
 
+## Understanding the Research Process
+
+### What Is a Literature Review?
+
+A literature review examines existing research on a particular topic to understand what researchers have discovered, where their findings agree or differ, and what questions remain unanswered.
+
+For this project, I examine original research studies and review papers to better understand the impact of generative AI in higher education.
+
+### What Is PRISMA 2020?
+
+**PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses)** is a set of reporting guidelines designed to make systematic reviews more transparent and easier to understand.
+
+PRISMA 2020 helps researchers clearly explain:
+
+- How research articles were identified.
+- How studies were selected for review.
+- Which studies met the inclusion criteria.
+- How findings were analyzed and reported.
+- What limitations may affect the conclusions.
+
+**How I'm Using PRISMA**
+
+I am currently using PRISMA 2020 to help develop a more structured approach to my literature review. My research is still ongoing, so I have not yet completed a formal systematic review.
+
+The goal is to make my research process more transparent, organized, and reproducible.
+
+**Learn More:** [PRISMA 2020 Guidelines](https://www.prisma-statement.org/prisma-2020)
+
+
+
+---
+
 ## Academic Performance vs. Actual Learning
 
 One important question in this research is whether using generative AI to improve academic performance also leads to better learning.
