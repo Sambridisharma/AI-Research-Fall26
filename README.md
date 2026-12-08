@@ -106,6 +106,59 @@ These studies examine different learning outcomes, so their results cannot be di
 **Key Question:** Does generative AI help students develop their own understanding, or does it sometimes make completing academic work easier without improving long-term learning?
 
 
+---
+
+## Research Gaps & Future Directions
+
+Although research on generative AI in higher education is growing, several important questions remain unanswered. Comparing existing studies has helped identify areas where further investigation is needed.
+
+### 1. Long-Term Knowledge Retention
+
+Many studies examine students' immediate performance on assignments or learning activities, but fewer investigate how well students remember information weeks or months later.
+
+**Future Research Question:** Does studying with GenAI improve long-term understanding, or does it primarily help students complete academic tasks more efficiently?
+
+### 2. AI Assistance vs. AI Dependence
+
+Students use AI in different ways. Some use it to understand difficult concepts, receive feedback, or practice skills, while others rely on it to generate answers or complete assignments.
+
+**Future Research Question:** How do different patterns of AI use affect students' ability to learn and solve problems independently?
+
+### 3. Critical Thinking & Cognitive Skills
+
+Existing studies suggest that GenAI can support certain thinking skills, but the findings vary depending on the learning activity and how AI is used.
+
+**Future Research Question:** Can AI-assisted learning strengthen critical thinking without reducing students' opportunities to develop their own reasoning skills?
+
+### 4. Assessment Validity & Academic Integrity
+
+As GenAI becomes more capable of completing academic tasks, traditional assignments may not always accurately measure students' independent knowledge and abilities.
+
+**Future Research Question:** How can universities design assessments that measure meaningful learning while allowing appropriate AI assistance?
+
+### 5. AI Literacy & Institutional Policies
+
+Students and instructors may have different levels of experience with GenAI, and university policies do not always provide clear guidance on acceptable use.
+
+**Future Research Question:** What types of AI literacy training and institutional policies best support responsible and effective AI use?
+
+---
+
+### Future Research Plans
+
+As this project continues, I plan to:
+
+- Expand the collection of original research and review papers.
+- Examine more studies involving academic performance and delayed knowledge-retention tests.
+- Compare general-purpose AI tools with educationally designed AI tutors.
+- Further develop the literature review methodology using PRISMA 2020 guidelines.
+- Investigate how students and instructors define responsible AI use.
+- Identify opportunities for future research involving student learning behaviors and academic outcomes.
+
+> **Research Direction:** A central question moving forward is not simply whether generative AI improves or harms education, but how different uses of AI influence students' ability to develop and retain knowledge independently.
+
+---
+
 
 
 
