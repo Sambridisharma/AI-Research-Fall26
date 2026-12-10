@@ -7,9 +7,6 @@ As an Undergraduate Research Assistant at the **University of Nebraska Omaha**, 
 
 **Faculty Advisor:** Dr. Kate Cooper
 <p align="center">
-  <img src="CBYTES Poster 36x48.pdf" alt="AI Research in Higher Education" width="1000">
-</p>
-<p align="center">
   <a href="assets/CBYTES%20Poster%2036x48.pdf">
     <img src="CBYTES Poster 36x48-1.png" alt="Research Poster: The Impact of Generative Artificial Intelligence in Higher Education" width="650">
   </a>
